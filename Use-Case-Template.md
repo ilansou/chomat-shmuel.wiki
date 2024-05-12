@@ -1,4 +1,3 @@
-# Use Case Template
 ## View Events
 _**Name:**_ View Events 
 
