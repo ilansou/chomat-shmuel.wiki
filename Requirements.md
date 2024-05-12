@@ -1,4 +1,3 @@
-# Requirements
 ## Functional Requirements
 * _**Filtering by Age Groups:**_ Users should be able to filter classes based on age groups, ensuring relevance to residents' preferences.
 * _**Admin Registration:**_ Admins should be able to register on the website by providing username, and password.
