@@ -2,13 +2,13 @@
 
 Welcome to the wiki page of Chomat Shmuel Community Connect! This project is dedicated to developing a user-friendly website for the residents of Chomat Shmuel.
 
-### Project Overview
+## Project Overview
 Chomat Shmuel Community Connect is designed to serve as a central online platform for our neighborhood. It provides a convenient space where residents can access information about local events, classes, and community updates.
 
-### Our Mission
+## Our Mission
 Our goal is to foster a stronger sense of community and connectivity among Chomat Shmuel residents. By offering a digital space where people can easily discover and engage with neighborhood activities and news, we aim to enhance community engagement and participation.
 
-### Key Features
+## Key Features
 
 * Events Calendar: Stay up-to-date with upcoming events and activities in Chomat Shmuel.
 * Classes and Activities: Explore a diverse range of classes and activities tailored to various interests and age groups.
