@@ -191,7 +191,7 @@ If there is an issue with the database or server connectivity during the login p
 **_Post Conditions:_** 
 
 *	The user is redirected to the external registration website.
-*.      The user has the option to register for the selected event on the external site.
+*      The user has the option to register for the selected event on the external site.
 
 ## Sign up for Event
 **_Name:_** Sign up for Event
@@ -212,6 +212,6 @@ The user identifies an event of interest and clicks on it. The system presents t
 **_Post Conditions:_** 
 
 *	The user is redirected to the external registration website.
-*.      The user has the option to register for the selected event on the external site.
+*      The user has the option to register for the selected event on the external site.
 
 
