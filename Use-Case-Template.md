@@ -7,11 +7,11 @@ _**Actors:**_ User, Database.
  
 _**Preconditions:**_ The user is on the homepage of the website. 
 
-_**Basic Flow:**_ When a user enter the website or that the user selects the "Events" tab from the navigation menu. The system displays a list of upcoming events, sorted by date. The user identifies an event of interest and clicks on it. The system presents the details of the event: title, description, date and time, location, and any accompanying media (image or video). 
+_**Basic Flow:**_ When a user enters the website or that the user selects the "Events" tab from the navigation menu. The system displays a list of upcoming events, sorted by date. The user identifies an event of interest and clicks on it. The system presents the details of the event: title, description, date and time, location, and any accompanying media (image or video). When the date of the event has passed the event will be automatically removed.
 
-_**Alternate Flow:**_ If there are no upcoming events: The system displays a message indicating either an empty list or a message that there are no upcoming events to display. 
+_**Alternate Flow:**_ None. 
 
-_**Exception Flows:**_ None 
+_**Exception Flows:**_ If there are no upcoming events: The system displays a message indicating either an empty list or a message that there are no upcoming events to display. 
 
 _**Post Conditions:**_ 
 
@@ -29,11 +29,11 @@ _**Post Conditions:**_
 
 **_Preconditions:_** The user is on the homepage of the website. 
 
-**_Basic Flow:_** The user selects the "Classes" tab from the navigation menu. The system displays available classes. The user may filter or search for specific classes based on category, ages etc. The user identifies a class of interest and clicks on it. The system presents the details of the class: title, description, schedules instructor information, and any other relevant details. 
+**_Basic Flow:_** The user selects the "Classes" tab from the navigation menu. The system displays available classes. The user may filter or search for specific classes based on category, age etc. The user identifies a class of interest and clicks on it. The system presents the details of the class: title, description, schedule instructor information, and any other relevant details. 
 
-**_Alternate Flow:_** If there are no classes available: The system displays a message indicating either an empty list or a message that there are no classes available to display. 
+**_Alternate Flow:_** None.
 
-**_Exception Flows:_** None 
+**_Exception Flows:_** If there are no classes available: The system displays a message indicating either an empty list or a message that there are no classes available to display.
 
 **_Post Conditions:_** 
 
@@ -51,11 +51,11 @@ _**Post Conditions:**_
 
 **_Preconditions:_** The user is on the homepage of the website. 
 
-**_Basic Flow:_** The system displays a list of recent news updates or announcements. The user identifies a news update of interest. The system presents the details of the news update: title, summary, date of publication, and full content.
+**_Basic Flow:_** The system displays a list of recent news updates or announcements. The user identifies a news update of interest. The system presents the details of the news update: title, summary, date of publication, and full content. When the date of the news and updates has passed the news and updates will be automatically removed.
 
-**_Alternate Flow:_** If there are no classes available: The system displays a message indicating either an empty list or a message that there are no classes available to display. 
+**_Alternate Flow:_** None.
 
-**_Exception Flows:_** None 
+**_Exception Flows:_** If there are no classes available: The system displays a message indicating either an empty list or a message that there are no classes available to display. 
 
 **_Post Conditions:_** 
 
@@ -130,8 +130,8 @@ The system cancels the operation and returns the admin to the classes list.
 **_Preconditions:_** The admin is logged into the community website. The admin is on the homepage of the website.
 
 **_Basic Flow:_** The admin selects the "Manage Updates". The system displays a list of existing updates or announcements. The admin chooses one of the following actions:
-Create Update: The admin clicks on the "Create Update" or "Add Announcement" button. The system presents a form for entering update details. The admin fills in the update details (e.g., title, content, date, category). The admin submits the form. The system creates the new update or announcement and adds it to the list.
-Edit Update: The admin selects the update they want to edit from the list. The system presents the update details in an editable format. The admin makes the necessary changes to the update details. The admin saves the changes. The system updates the update details.
+Create Update: The admin clicks on the "Create Update" or "Add Announcement" button. The system presents a form for entering updated details. The admin fills in the update details (e.g., title, content, date, category). The admin submits the form. The system creates a new update or announcement and adds it to the list.
+Edit Update: The admin selects the update they want to edit from the list. The system presents the updated details in an editable format. The admin makes the necessary changes to the update details. The admin saves the changes. The system updates the update details.
 Delete Update: The admin selects the update they want to delete from the list. The admin confirms the deletion. The system removes the update from the list. The system updates the updates list accordingly.
 
 **_Alternate Flow:_** If the admin decides to cancel the creation or editing of an update:
@@ -172,3 +172,46 @@ If there is an issue with the database or server connectivity during the login p
 
 *	If the login is successful, the admin gains access to administrative functionalities.
 *	If the login fails, the admin remains on the login page and is prompted to try again.
+
+## Sign up for Class
+**_Name:_** Sign up for Class
+
+**_Brief Description:_** This use case allows users to register for available community classes via an external registration website
+
+**_Actors:_** User, External Database.
+
+**_Preconditions:_** The user is on the homepage of the website.
+
+**_Basic Flow:_** The user selects the "Classes" tab from the navigation menu. The system retrieves and displays a list of available classes. The user may filter or search for specific classes based on category, age, etc. The user identifies a class of interest and clicks on it. The system presents the class details, including the title, description, schedules, instructor information, and any other relevant details. The user clicks on the registration link provided in the class details. The system redirects the user to the external registration website.
+
+**_Alternate Flow:_**  None.
+
+**_Exception Flows:_**  In case of any error after clicking on the link, an error message will be displayed for which the server or browser is responsible.
+
+**_Post Conditions:_** 
+
+*	The user is redirected to the external registration website.
+*.      The user has the option to register for the selected event on the external site.
+
+## Sign up for Event
+**_Name:_** Sign up for Event
+
+**_Brief Description:_** This use case allows users to register for upcoming community events via an external registration website.
+
+**_Actors:_** User, External Database.
+
+**_Preconditions:_** The user is on the homepage of the website.
+
+**_Basic Flow:_** The user enters the website or selects the "Events" tab from the navigation menu. The system retrieves and displays a list of upcoming events, sorted by date.
+The user identifies an event of interest and clicks on it. The system presents the event details, including the title, description, date and time, location, and any accompanying media (image or video). The user clicks on the registration link provided in the event details. The system redirects the user to the external registration website.
+
+**_Alternate Flow:_**  None.
+
+**_Exception Flows:_**  In case of any error after clicking on the link, an error message will be displayed for which the server or browser is responsible.
+
+**_Post Conditions:_** 
+
+*	The user is redirected to the external registration website.
+*.      The user has the option to register for the selected event on the external site.
+
+
