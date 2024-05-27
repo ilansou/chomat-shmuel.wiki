@@ -42,7 +42,7 @@ _**Post Conditions:**_
 *	The user can navigate back to the list of available classes or other sections of the website.
 *	If there are no classes available, the user is informed accordingly, either through an empty list or a message indicating the absence of available classes.
 
-## View News Updates
+## View News And Updates
 **_Name:_** View News Updates 
 
 **_Brief Description:_** This use case involves users viewing the latest news updates or announcements from the community.
@@ -64,7 +64,7 @@ _**Post Conditions:**_
 *	If there are no news updates available, the user is informed accordingly, either through an empty list or a message indicating the absence of news updates.
 *	The database reflects any updates made to the viewed news updates or announcements.
 
-## Manage Event
+## Manage Events
 **_Name:_** Manage Event
 
 **_Brief Description:_** This use case involves admins managing events in the community, including creating, editing, and deleting events.
@@ -173,7 +173,7 @@ If there is an issue with the database or server connectivity during the login p
 *	If the login is successful, the admin gains access to administrative functionalities.
 *	If the login fails, the admin remains on the login page and is prompted to try again.
 
-## Sign up for Class
+## Sign up to Class
 **_Name:_** Sign up for Class
 
 **_Brief Description:_** This use case allows users to register for available community classes via an external registration website
@@ -193,7 +193,7 @@ If there is an issue with the database or server connectivity during the login p
 *	The user is redirected to the external registration website.
 * The user has the option to register for the selected event on the external site.
 
-## Sign up for Event
+## Sign up to Event
 **_Name:_** Sign up for Event
 
 **_Brief Description:_** This use case allows users to register for upcoming community events via an external registration website.
