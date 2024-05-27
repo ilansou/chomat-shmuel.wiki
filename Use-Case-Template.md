@@ -174,7 +174,7 @@ If there is an issue with the database or server connectivity during the login p
 *	If the login fails, the admin remains on the login page and is prompted to try again.
 
 ## Sign up to Class
-**_Name:_** Sign up for Class
+**_Name:_** Sign up to Class
 
 **_Brief Description:_** This use case allows users to register for available community classes via an external registration website
 
@@ -194,7 +194,7 @@ If there is an issue with the database or server connectivity during the login p
 * The user has the option to register for the selected event on the external site.
 
 ## Sign up to Event
-**_Name:_** Sign up for Event
+**_Name:_** Sign up to Event
 
 **_Brief Description:_** This use case allows users to register for upcoming community events via an external registration website.
 
