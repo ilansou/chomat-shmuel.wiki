@@ -5,7 +5,8 @@
 Classes: Users view available classes or activities, including titles, schedules, and instructor name.
 News Updates: Users stay informed with community news, presented with titles, summaries, and publication dates.
 * _**Responsive Design:**_ The website is optimized for both mobile, tablet and desktop devices.
-* _**Automatic Event Removal:**_ When the date of an event has passed, the system will automatically trigger a process to completely remove the event from the website, allowing users and admin to focus on upcoming events and ensuring continuous relevance in the event catalog. (there is no need to save passed events in archive).
+* _**Automatic Event Removal:**_ When the date of an event has passed, the system will automatically trigger a process to completely remove the event from the website, allowing users and admin to focus on upcoming events and ensuring continuous relevance in the event catalog. (there is no need to save passed events in the archive).
+* _**Automatic News and Updates Removal:**_ When the date of news and updates has passed, the system will automatically trigger a process to completely remove the news and updates from the website, allowing users and admin to focus on upcoming news and updates and ensuring continuous relevance in the news and updates list. (there is no need to save passed news and updates in the archive).
 
 ## Non Functional Requirements
 * _**Branding and Design:**_ The website features a design that incorporates the official colors of the organization or entity, along with its logo.
