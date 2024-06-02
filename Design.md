@@ -1,2 +1,2 @@
-![Database ER diagram (crow's foot)](https://github.com/ilansou/chomat-shmuel/assets/102189873/cb5485e0-d52d-4fd2-b772-ed586c981ddb)
+![Database ER diagram](https://github.com/ilansou/chomat-shmuel/assets/102189873/5509e2e3-e7d2-41c5-86af-3fd275916755)
 
