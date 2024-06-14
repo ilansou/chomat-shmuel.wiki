@@ -1,6 +1,3 @@
-Certainly! Here are the updated test cases with the required fields specified for the "Create without required fields" scenarios in TC-007, TC-011, and TC-015:
-
-```markdown
 # Test Plan
 
 ## Test Cases
@@ -50,7 +47,4 @@ Certainly! Here are the updated test cases with the required fields specified fo
 | TC-016  | Successful login                      | Admin has valid credentials | 1. Navigate to the login page.<br>2. Enter valid username and password.<br>3. Submit the login form.                                                     | Valid username and password                                  | Admin is successfully logged in and redirected to the homepage with access to administrative functionalities. |                |             |
 | TC-017  | Unsuccessful login with incorrect password | Admin has valid username   | 1. Navigate to the login page.<br>2. Enter valid username and incorrect password.<br>3. Submit the login form.                                           | Valid username and incorrect password                         | Error message is displayed indicating login attempt failed.                                          |                |             |
 | TC-018  | Unsuccessful login with incorrect username | Admin has valid password   | 1. Navigate to the login page.<br>2. Enter incorrect username and valid password.<br>3. Submit the login form.                                           | Incorrect username and valid password                         | Error message is displayed indicating login attempt failed.                                          |                |             |
-| TC-019  | Login with missing credentials        | Admin is on the login page | 1. Navigate
-
- to the login page.<br>2. Leave username or password field empty.<br>3. Submit the login form.                                               | Missing username or password                                  | Error message is displayed indicating that both fields are required.                                 |                |             |
-```
+| TC-019  | Login with missing credentials        | Admin is on the login page | 1. Navigate to the login page.<br>2. Leave username or password field empty.<br>3. Submit the login form.                                               | Missing username or password                                  | Error message is displayed indicating that both fields are required.                                 |                |             |
